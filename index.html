@@ -1,0 +1,308 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>\n<div class="opening-ribbon" style="background:#f2bc4e;color:#12301f;text-align:center;padding:10px 14px;font-weight:700;letter-spacing:1.5px;">OPENING SOON · விரைவில் திறக்கப்படுகிறது</div>
+<title>Parivia Healthcare</title>
+<meta name="claude:search" content="Website for Parivia Healthcare, a pharmaceutical wholesale supplier in Sayalkudi, Ramanathapuram, Tamil Nadu. Pages cover what the company supplies, how to place a wholesale order, and contact details, with an English and Tamil language switch. Deep green, mint and gold brand colours with a leaf-shaped P logo. Also known as Parivia Pharmaceutical, medicine wholesaler, pharma distributor.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: full-bleed green hero, product sections, ordering steps and contact. */
+:root{
+  --bg:#f8f5ec; --surface:#ffffff; --fg:#12301f; --muted:#4f6a5a; --line:#dcd7c5;
+  --green:#155230; --green-deep:#0d3a21; --mint:#5ed3a8; --gold:#f2bc4e; --cream:#f8f5ec;
+  --accent-text:#0f6b44; --chip:#e8f3ea;
+  --font-body:'Poppins','Noto Sans Tamil',system-ui,sans-serif;
+  --font-ta:'Noto Sans Tamil','Poppins',system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b2517; --surface:#123423; --fg:#f3efe3; --muted:#a8c1b2; --line:#24503a;
+  --green:#0f4126; --green-deep:#082015; --accent-text:#5ed3a8; --chip:#17402b; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0b2517; --surface:#123423; --fg:#f3efe3; --muted:#a8c1b2; --line:#24503a;
+  --green:#0f4126; --green-deep:#082015; --accent-text:#5ed3a8; --chip:#17402b; color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.6}
+html[lang="ta"] body{font-family:var(--font-ta);line-height:1.75}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.15;margin:0}
+p{margin:0}
+.wrap{max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* hero */
+.hero{background:var(--green);color:#f8f5ec;position:relative;overflow:hidden;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px);padding-bottom:72px}
+.leafbg{position:absolute;pointer-events:none;opacity:.55}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{display:block;font-size:22px;font-weight:700;line-height:1}
+.brand small{display:block;font-size:10px;letter-spacing:.32em;color:var(--gold);font-weight:500;margin-top:5px}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;align-items:center}
+.nav a.l{padding:8px 12px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500;color:#e5efe6}
+.nav a.l:hover{background:rgba(255,255,255,.1)}
+.pill{border:1.5px solid rgba(248,245,236,.5);background:transparent;color:#f8f5ec;border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.pill:hover{background:rgba(255,255,255,.12)}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center;margin-top:64px;position:relative}
+.eyebrow{font-size:12px;letter-spacing:.28em;font-weight:600;color:var(--gold);text-transform:uppercase}
+.hero h1{font-size:clamp(2.2rem,5.4vw,4rem);font-weight:700;margin-top:16px;letter-spacing:-.01em}
+html[lang="ta"] .hero h1{font-size:clamp(2rem,4.8vw,3.4rem);letter-spacing:0}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.lede{margin-top:20px;max-width:46ch;color:#d6e6da;font-size:1.06rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 24px;font:inherit;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.btn.gold{background:var(--gold);color:#2a1d02}
+.btn.gold:hover{background:#f7cb6c}
+.btn.ghost{border-color:rgba(248,245,236,.55);color:#f8f5ec;background:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.tagline{margin-top:22px;font-size:clamp(1.1rem,2.4vw,1.45rem);font-weight:600;color:var(--gold);font-family:var(--font-ta)}
+.deliv{display:flex;align-items:center;gap:10px;margin-top:26px;font-weight:600;font-size:15px;color:#f8f5ec}
+.deliv svg{color:var(--gold);flex:none}
+.orderline{background:var(--cream);color:#12301f;border-radius:24px;padding:28px;position:relative}
+.orderline .tag{display:inline-block;background:#12301f;color:var(--gold);font-size:11px;letter-spacing:.22em;font-weight:600;border-radius:999px;padding:5px 12px;text-transform:uppercase}
+.orderline .num{font-size:clamp(1.5rem,3.4vw,2rem);font-weight:700;margin-top:16px;font-variant-numeric:tabular-nums;letter-spacing:.01em;overflow-wrap:anywhere}
+.orderline p{color:#4f6a5a;font-size:14px;margin-top:6px}
+.orderline .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.orderline .btn{padding:10px 18px;font-size:14px}
+.orderline .btn.dark{background:#155230;color:#f8f5ec}
+.orderline .btn.dark:hover{background:#0f4126}
+.orderline .btn.line{border-color:#155230;color:#155230;background:transparent}
+.orderline .btn.line:hover{background:#e8f3ea}
+.orderline hr{border:0;border-top:1px solid #dcd7c5;margin:20px 0 14px}
+.orderline .where{font-size:14px;font-weight:600}
+
+/* sections */
+section{padding-block:80px}
+.kicker{font-size:12px;letter-spacing:.26em;font-weight:600;color:var(--accent-text);text-transform:uppercase}
+h2{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:700;margin-top:10px;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:58ch;margin-top:14px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.facts{display:grid;gap:0;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-text);font-weight:600;padding-top:3px}
+.facts dd{margin:0;font-weight:500}
+.facts{margin:0}
+
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.cat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.cat .ic{width:44px;height:44px;border-radius:12px;background:var(--chip);display:grid;place-items:center;color:var(--accent-text)}
+.cat h3{font-size:1.1rem;font-weight:600}
+.cat p{color:var(--muted);font-size:.94rem}
+.note{margin-top:20px;font-size:.9rem;color:var(--muted)}
+
+.steps{background:var(--green);color:#f8f5ec}
+.steps .kicker{color:var(--gold)}
+.steps .sub{color:#cfe1d4}
+.stepgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid rgba(248,245,236,.25)}
+.step{padding:28px 28px 8px 0}
+.step+.step{padding-left:28px;border-left:1px solid rgba(248,245,236,.25)}
+.step .n{font-size:13px;letter-spacing:.2em;color:var(--mint);font-weight:600}
+.step h3{font-size:1.25rem;margin-top:10px;font-weight:600}
+.step p{margin-top:8px;color:#cfe1d4;font-size:.95rem}
+
+
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px}
+.cl{display:grid;gap:22px;margin-top:28px}
+.cl div{display:grid;gap:2px}
+.cl dt{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-text);font-weight:600}
+.cl dd{margin:0;font-size:1.1rem;font-weight:500}
+.cl .copy{margin-top:8px;justify-self:start;background:transparent;border:1.5px solid var(--line);color:var(--fg);border-radius:999px;padding:5px 14px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.cl .copy:hover{border-color:var(--accent-text)}
+form{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--muted)}
+input,textarea,select{font:inherit;font-size:15px;font-weight:400;color:var(--fg);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;width:100%;min-width:0}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent-text);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent-text) 25%,transparent)}
+textarea{min-height:110px;resize:vertical}
+form .btn.gold{justify-self:start}
+.out{display:none;gap:12px;background:var(--chip);border-radius:14px;padding:16px}
+.out.show{display:grid}
+.out pre{margin:0;white-space:pre-wrap;font:inherit;font-size:14px;overflow-wrap:anywhere}
+.out .row{display:flex;gap:10px;flex-wrap:wrap}
+.out .btn{padding:9px 16px;font-size:14px;border-color:var(--accent-text);color:var(--accent-text);background:transparent}
+.out .btn:hover{background:var(--surface)}
+.hint{font-size:13px;color:var(--muted)}
+
+footer{background:var(--green-deep);color:#cfe1d4;padding-block:36px calc(36px + env(safe-area-inset-bottom,0px))}
+footer .in{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;align-items:center;font-size:14px}
+footer .brand b{color:#f8f5ec}
+
+@media (max-width:860px){
+  .herogrid,.about,.contact{grid-template-columns:minmax(0,1fr);gap:36px}
+  .herogrid{margin-top:44px}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stepgrid{grid-template-columns:minmax(0,1fr)}
+  .step,.step+.step{padding:24px 0 8px;border-left:0}
+  .step+.step{border-top:1px solid rgba(248,245,236,.25)}
+  section{padding-block:60px}
+}
+@media (max-width:560px){
+  .cats,.two{grid-template-columns:minmax(0,1fr)}
+  .facts div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .nav ul .l{display:none}
+}
+@media (prefers-reduced-motion:no-preference){.btn,.pill,.nav a.l{transition:background .15s,border-color .15s}}
+</style>
+
+<header class="hero">
+  <svg class="leafbg" style="right:-120px;top:-60px" width="520" height="340" viewBox="-110 -80 220 160" aria-hidden="true"><path d="M-100 0 C-60 -90 40 -70 100 -60 C110 20 40 70 -100 0 Z" fill="#1f6a41"/><path d="M-90 0 C-30 -10 40 -30 85 -55" fill="none" stroke="#155230" stroke-width="2"/></svg>
+  <svg class="leafbg" style="left:-160px;bottom:-120px;transform:rotate(25deg)" width="560" height="360" viewBox="-110 -80 220 160" aria-hidden="true"><path d="M-100 0 C-60 -90 40 -70 100 -60 C110 20 40 70 -100 0 Z" fill="#1b5f39"/><path d="M-90 0 C-30 -10 40 -30 85 -55" fill="none" stroke="#155230" stroke-width="2"/></svg>
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top" id="top">
+        <svg width="34" height="44" viewBox="320 346 172 220" aria-hidden="true"><path d="M366 368 C380 360 395 355 412 355 C455 355 488 385 488 427 C488 466 455 492 414 492 C397 492 380 489 366 485 Z" fill="#5ed3a8"/><path d="M377 470 C420 455 450 430 467 394" fill="none" stroke="#155230" stroke-width="5" stroke-linecap="round"/><rect x="324" y="350" width="44" height="160" rx="22" fill="#f8f5ec"/><circle cx="345" cy="544" r="17" fill="#f2bc4e"/></svg>
+        <span><b>Parivia</b><small>HEALTHCARE</small></span>
+      </a>
+      <ul>
+        <li><a class="l" href="#about" data-i="nav_about">About</a></li>
+        <li><a class="l" href="#products" data-i="nav_products">Products</a></li>
+        <li><a class="l" href="#order" data-i="nav_order">How to order</a></li>
+        <li><a class="l" href="#contact" data-i="nav_contact">Contact</a></li>
+        <li><button class="pill" id="lang" type="button" aria-label="Switch language">தமிழ்</button></li>
+      </ul>
+    </nav>
+
+    <div class="herogrid">
+      <div>
+        <p class="eyebrow" data-i="eyebrow">Wholesale · Sayalkudi, Ramanathapuram</p>
+        <h1 data-i="h1">Wholesale medicines, <em>supplied with care.</em></h1>
+        <p class="tagline" data-i="tagline">உங்கள் நலன்… எங்கள் பொறுப்பு!</p>
+        <p class="lede" data-i="lede">Parivia Healthcare supplies pharmacies, clinics and medical shops across Ramanathapuram with the medicines they need, ready when they need them.</p>
+        <div class="cta">
+          <a class="btn gold" href="#contact" data-i="cta1">Place a wholesale enquiry</a>
+          <a class="btn ghost" href="#products" data-i="cta2">See what we supply</a>
+        </div>
+        <p class="deliv"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span data-i="deliv">Fast and safe delivery</span></p>
+      </div>
+      <aside class="orderline" aria-label="Opening soon">
+        <span class="tag" data-i="opening_tag">COMING SOON</span>
+        <div class="num" data-i="opening_title">OPENING SOON</div>
+        <p data-i="opening_text">PARIVIA HEALTHCARE is getting ready to serve you.</p>
+        <p class="where" data-i="where">Sayalkudi, Ramanathapuram, Tamil Nadu</p>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <p class="kicker" data-i="k_about">About us</p>
+      <h2 data-i="h_about">A local wholesaler for local pharmacies.</h2>
+      <p class="sub" data-i="p_about">Parivia Healthcare is a pharmaceutical wholesale business based in Sayalkudi. We work with medical shops, clinics and hospitals nearby, with a focus on dependable wholesale service and timely supply.</p>
+    </div>
+    <dl class="facts">
+      <div><dt data-i="f1">Business</dt><dd data-i="f1v">Pharmaceutical wholesale</dd></div>
+      <div><dt data-i="f2">Serves</dt><dd data-i="f2v">Pharmacies, clinics and medical shops</dd></div>
+      <div><dt data-i="f3">Location</dt><dd data-i="f3v">Sayalkudi, Ramanathapuram district</dd></div>
+      <div><dt data-i="f5">Delivery</dt><dd data-i="f5v">Fast and safe delivery to your shop or clinic</dd></div>
+      <div><dt data-i="f4">Languages</dt><dd data-i="f4v">தமிழ் and English</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="products" style="background:color-mix(in srgb,var(--chip) 55%,var(--bg))">
+  <div class="wrap">
+    <p class="kicker" data-i="k_prod">What we supply</p>
+    <h2 data-i="h_prod">Everyday medicines and supplies, in bulk.</h2>
+    <p class="sub" data-i="p_prod">Ask for any item on your list. If it is not in stock, we tell you straight away and arrange it.</p>
+    <div class="cats">
+      <article class="cat"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-35 12 12)"/><path d="M9 7.8l6 8.4" transform="rotate(0)"/></svg></div><h3 data-i="c1">Tablets &amp; capsules</h3><p data-i="c1p">Prescription and everyday medicines in strips and packs.</p></article>
+      <article class="cat"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v4l-5 9a3 3 0 0 0 2.6 4.5h8.8A3 3 0 0 0 19 16l-5-9V3"/><path d="M7.5 14h9"/></svg></div><h3 data-i="c2">Syrups &amp; liquids</h3><p data-i="c2p">Syrups, suspensions, drops and oral solutions.</p></article>
+      <article class="cat"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M4 20l1-4 11-11 3 3L8 19zM11 9l4 4M2 22l3-3"/></svg></div><h3 data-i="c3">Injectables</h3><p data-i="c3p">Vials, ampoules and injections, stored and handled properly.</p></article>
+      <article class="cat"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.5 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z"/></svg></div><h3 data-i="c4">Health &amp; wellness</h3><p data-i="c4p">Vitamins, supplements and nutrition products.</p></article>
+      <article class="cat"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M12 10.5v6M9 13.5h6M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2"/></svg></div><h3 data-i="c5">First aid &amp; surgical</h3><p data-i="c5p">Dressings, bandages, gloves, syringes and consumables.</p></article>
+      <article class="cat"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="17" r="3"/><path d="M20.2 19.2L22 21"/></svg></div><h3 data-i="c6">Something else?</h3><p data-i="c6p">Send us your list. We will check availability and quote.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="steps">
+  <div class="wrap">
+    <p class="kicker" data-i="k_order">How to order</p>
+    <h2 data-i="h_order">Three steps from list to shelf.</h2>
+    <p class="sub" data-i="p_order">Ordering is simple and does not need an account.</p>
+    <div class="stepgrid">
+      <div class="step"><span class="n" data-i="s1n">STEP 1</span><h3 data-i="s1">Send your list</h3><p data-i="s1p">Call us or fill in the enquiry form with the items and quantities you need.</p></div>
+      <div class="step"><span class="n" data-i="s2n">STEP 2</span><h3 data-i="s2">We confirm stock and price</h3><p data-i="s2p">We reply with what is available, the price and when it can reach you.</p></div>
+      <div class="step"><span class="n" data-i="s3n">STEP 3</span><h3 data-i="s3">Fast and safe delivery</h3><p data-i="s3p">Your order is packed carefully and delivered quickly to your shop or clinic.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker" data-i="k_contact">Contact</p>
+      <h2 data-i="h_contact">Get in touch with Parivia Healthcare.</h2>
+      <p class="sub" data-i="p_contact">For enquiries and business information, please email us.</p>
+      <dl class="cl">
+        <div><dt data-i="l_email">Email</dt><dd><a href="mailto:parivehealthcare@gmail.com">parivehealthcare@gmail.com</a></dd></div>
+        <div><dt data-i="l_addr">Address</dt><dd data-i="addr">Sayalkudi, Ramanathapuram,<br>Tamil Nadu</dd></div>
+        <div><dt data-i="l_type">Business</dt><dd data-i="otype">Pharmaceutical wholesale</dd></div>
+        <div><dt data-i="l_status">Status</dt><dd data-i="status">Opening soon</dd></div>
+      </dl>
+    </div>
+    <div class="orderline">
+      <span class="tag" data-i="enq_tag">EMAIL ENQUIRY</span>
+      <h3 data-i="enq_title">We look forward to hearing from you.</h3>
+      <p data-i="enq_text">Send your business enquiries to our email address.</p>
+      <a class="btn gold" href="mailto:parivehealthcare@gmail.com" data-i="email_btn">Email Parivia Healthcare</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap in">
+    <a class="brand" href="#top"><svg width="26" height="34" viewBox="320 346 172 220" aria-hidden="true"><path d="M366 368 C380 360 395 355 412 355 C455 355 488 385 488 427 C488 466 455 492 414 492 C397 492 380 489 366 485 Z" fill="#5ed3a8"/><path d="M377 470 C420 455 450 430 467 394" fill="none" stroke="#0d3a21" stroke-width="5" stroke-linecap="round"/><rect x="324" y="350" width="44" height="160" rx="22" fill="#f8f5ec"/><circle cx="345" cy="544" r="17" fill="#f2bc4e"/></svg><span><b>Parivia</b><small>HEALTHCARE</small></span></a>
+    <span data-i="foot">Sayalkudi, Ramanathapuram · parivehealthcare@gmail.com</span>
+    <span data-i="tagline">உங்கள் நலன்… எங்கள் பொறுப்பு!</span>
+  </div>
+</footer>
+
+<script>
+const T={
+ ta:{
+  tagline:"உங்கள் நலன்… எங்கள் பொறுப்பு!",nav_about:"எங்களைப் பற்றி",nav_products:"தயாரிப்புகள்",nav_order:"ஆர்டர் செய்ய",nav_contact:"தொடர்புக்கு",
+  eyebrow:"மொத்த விற்பனை · சாயல்குடி, இராமநாதபுரம்",
+  h1:"நம்பகமான மருந்து <em>மொத்த விற்பனை.</em>",
+  lede:"மருந்தகங்கள், கிளினிக்குகள் மற்றும் மருத்துவக் கடைகளுக்குத் தேவையான மருந்துகளை, தேவையான நேரத்தில் பரிவியா ஹெல்த்கேர் வழங்குகிறது.",
+  cta1:"மொத்த விசாரணை அனுப்புக",cta2:"எங்கள் தயாரிப்புகள்",
+  opening_tag:"விரைவில்",opening_title:"விரைவில் திறக்கப்படுகிறது",opening_text:"உங்களுக்கு சேவை செய்ய பரிவியா ஹெல்த்கேர் தயாராகி வருகிறது.",where:"சாயல்குடி, இராமநாதபுரம், தமிழ்நாடு",
+  k_about:"எங்களைப் பற்றி",h_about:"உள்ளூர் மருந்தகங்களுக்கு உள்ளூர் மொத்த விற்பனையாளர்.",
+  p_about:"பரிவியா ஹெல்த்கேர் சாயல்குடியில் செயல்படும் மருந்து மொத்த விற்பனை நிறுவனம். அருகிலுள்ள மருத்துவக் கடைகள், கிளினிக்குகள் மற்றும் மருத்துவமனைகளுடன் இணைந்து செயல்படுகிறோம்.",
+  f1:"தொழில்",f1v:"மருந்து மொத்த விற்பனை",f2:"சேவை",f2v:"மருந்தகங்கள், கிளினிக்குகள், மருத்துவக் கடைகள்",f3:"இடம்",f3v:"சாயல்குடி, இராமநாதபுரம் மாவட்டம்",f4:"மொழிகள்",f4v:"தமிழ் மற்றும் ஆங்கிலம்",
+  k_prod:"நாங்கள் வழங்குவது",h_prod:"அன்றாட மருந்துகள் மற்றும் பொருட்கள், மொத்தமாக.",
+  p_prod:"உங்கள் பட்டியலில் உள்ள எந்தப் பொருளையும் கேளுங்கள். இருப்பு இல்லையெனில் உடனே தெரிவித்து ஏற்பாடு செய்வோம்.",
+  c1:"மாத்திரைகள் & காப்ஸ்யூல்கள்",c1p:"அன்றாடப் பயன்பாட்டு மற்றும் மருந்துச்சீட்டு மருந்துகள்.",
+  c2:"சிரப் & திரவ மருந்துகள்",c2p:"சிரப், சஸ்பென்ஷன், சொட்டு மருந்துகள்.",
+  c3:"ஊசி மருந்துகள்",c3p:"வயல்கள், ஆம்பூல்கள் மற்றும் ஊசி மருந்துகள்.",
+  c4:"ஆரோக்கியம்",c4p:"வைட்டமின்கள், சத்துப் பொருட்கள்.",
+  c5:"முதலுதவி & அறுவை சிகிச்சை",c5p:"கட்டுகள், கையுறைகள், ஊசிகள் மற்றும் பிற பொருட்கள்.",
+  c6:"வேறு ஏதாவது?",c6p:"உங்கள் பட்டியலை அனுப்புங்கள். இருப்பு மற்றும் விலை தெரிவிப்போம்.",
+  k_order:"ஆர்டர் செய்யும் முறை",h_order:"பட்டியலில் இருந்து கடை வரை மூன்று படிகள்.",p_order:"ஆர்டர் செய்ய கணக்கு எதுவும் தேவையில்லை.",
+  s1n:"படி 1",s1:"பட்டியலை அனுப்புங்கள்",s1p:"தேவையான பொருட்கள் மற்றும் அளவுகளுடன் எங்களை அழைக்கவும் அல்லது படிவத்தை நிரப்பவும்.",
+  s2n:"படி 2",s2:"இருப்பு மற்றும் விலை உறுதி",s2p:"கிடைக்கும் பொருட்கள், விலை மற்றும் வந்து சேரும் நேரத்தை தெரிவிப்போம்.",
+  s3n:"படி 3",s3:"விரைவான, பாதுகாப்பான விநியோகம்",s3p:"பொருட்கள் கவனமாகப் பேக் செய்யப்பட்டு, விரைவாக உங்கள் கடை அல்லது கிளினிக்கிற்கு வழங்கப்படும்.",
+  deliv:"விரைவான மற்றும் பாதுகாப்பான விநியோகம்",f5:"விநியோகம்",f5v:"உங்கள் கடை அல்லது கிளினிக்கிற்கு விரைவான, பாதுகாப்பான விநியோகம்",
+  kural:"திருக்குறள் 972",
+  k_contact:"தொடர்புக்கு",h_contact:"பரிவியா ஹெல்த்கேரைத் தொடர்பு கொள்ளுங்கள்.",p_contact:"விசாரணைகள் மற்றும் வணிகத் தகவல்களுக்கு மின்னஞ்சல் அனுப்புங்கள்.",
+  l_email:"மின்னஞ்சல்",l_addr:"முகவரி",addr:"சாயல்குடி, இராமநாதபுரம்,<br>தமிழ்நாடு",l_type:"வணிகம்",otype:"மருந்து மொத்த விற்பனை",l_status:"நிலை",status:"விரைவில் திறக்கப்படும்",
+  enq_tag:"மின்னஞ்சல் விசாரணை",enq_title:"உங்கள் மின்னஞ்சலை எதிர்பார்க்கிறோம்.",enq_text:"வணிக விசாரணைகளை எங்கள் மின்னஞ்சல் முகவரிக்கு அனுப்புங்கள்.",email_btn:"பரிவியா ஹெல்த்கேருக்கு மின்னஞ்சல் அனுப்புங்கள்",
+  foot:"சாயல்குடி, இராமநாதபுரம் · parivehealthcare@gmail.com"
+ }
+};
+const en={};
+document.querySelectorAll('[data-i]').forEach(e=>{en[e.dataset.i]=e.innerHTML});
+T.en=en;
+let lang='en';
+function setLang(l){
+  lang=l;document.documentElement.lang=l;
+  document.querySelectorAll('[data-i]').forEach(e=>{const v=T[l][e.dataset.i];if(v!==undefined)e.innerHTML=v});
+  document.getElementById('lang').textContent=l==='en'?'தமிழ்':'English';
+}
+document.getElementById('lang').addEventListener('click',()=>setLang(lang==='en'?'ta':'en'));
+
+// Contact is email-only. No phone number or WhatsApp contact is displayed.
+</script>
+
+</body></html>
